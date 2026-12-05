@@ -85,9 +85,6 @@ the timer rate and text mode.
 * Game state shared by many procedures (Mario, camera, score) is kept in
   variables; values that differ per call are passed on the stack.
 
-## AI assistance
-Code was developed with the help of an AI tool, as permitted by the instructor.
-
 ## Bonus
 Walking animation (stand and run frames alternate).
 
